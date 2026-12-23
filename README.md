@@ -1,76 +1,97 @@
-# Tranex Flutter Frontend — Lavender Edition
+<div align="center">
 
-Frontend Flutter Web dengan tema ungu lavender dan putih. Fitur:
-- Welcome / halaman awal
-- Login email dan password
-- Registrasi akun
-- Lupa kata sandi via Firebase Authentication
-- Beranda setelah login
-- Profil pengguna
-- Logout
-- Pemantauan sesi autentikasi (tetap login saat halaman dimuat ulang, sesuai sesi Firebase)
+# 🚌 TranexGo
 
-## 1. Persiapan
-Pastikan Flutter SDK, Git, dan Visual Studio Code sudah terpasang.
+**Aplikasi Pemesanan Tiket Transportasi Berbasis Web**
 
-Periksa instalasi:
-```bash
-flutter doctor
-```
+*Perjalanan Lebih Mudah, Hidup Lebih Dekat.*
 
-Aktifkan dukungan web bila diperlukan:
-```bash
-flutter config --enable-web
-```
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Midtrans](https://img.shields.io/badge/Midtrans-17365D?style=for-the-badge)
 
-## 2. Buat / hubungkan proyek Firebase
-1. Buka https://console.firebase.google.com/ lalu buat proyek, misalnya `tranex-ticketing`.
-2. Pada menu Authentication > Get started > Sign-in method, aktifkan **Email/Password**.
-3. Pasang Firebase CLI dan FlutterFire CLI sesuai panduan resmi:
-   - https://firebase.google.com/docs/cli
-   - https://firebase.google.com/docs/flutter/setup
-4. Login ke Firebase CLI:
-```bash
-firebase login
-```
-5. Dari folder proyek ini, jalankan:
-```bash
-dart pub global activate flutterfire_cli
-flutterfire configure
-```
-Pilih proyek Firebase dan platform Web. Perintah tersebut membuat `lib/firebase_options.dart`.
-6. Jalankan:
-```bash
-flutter pub get
-flutter run -d chrome
-```
+**Capstone Project — Kelompok 5**
 
-> Jangan membuat sendiri file `firebase_options.dart`; biarkan FlutterFire CLI membuat konfigurasi untuk proyek Firebase milikmu.
+Universitas Negeri Padang | 2026
 
-## 3. Struktur folder
-```text
-lib/
-  main.dart
-  firebase_options.dart   # dibuat oleh flutterfire configure
-  screens/
-    auth_gate.dart
-    welcome_screen.dart
-    login_screen.dart
-    register_screen.dart
-    forgot_password_screen.dart
-    home_screen.dart
-    profile_screen.dart
-  widgets/
-    app_background.dart
-    tranex_logo.dart
-    auth_card.dart
-    soft_button.dart
-  theme/
-    app_theme.dart
-```
+</div>
 
-## 4. Catatan penting
-- Frontend ini belum memesan tiket dan belum menyimpan jadwal atau booking ke Cloud Firestore.
-- Akun dan sesi login dikelola oleh Firebase Authentication.
-- Proyek ini tidak membuat role admin. Jangan memberikan hak admin hanya berdasarkan email yang dikirim dari frontend. Untuk sistem admin, gunakan custom claims atau kontrol akses tepercaya di backend serta Firebase Security Rules.
-- Sebelum produksi, atur domain resmi, kebijakan privasi, validasi akses, proteksi spam, dan aturan keamanan Firebase.
+---
+
+## 📌 Tentang Project
+
+TranexGo merupakan aplikasi pemesanan tiket transportasi 
+berbasis web yang dikembangkan untuk mempermudah 
+pemesanan tiket, pembayaran digital, serta akses 
+informasi perjalanan secara terintegrasi.
+
+Project ini dikembangkan dengan PT Lubuk Basung Express 
+sebagai mitra, dengan cakupan rute:
+
+**Padang ↔ Pariaman ↔ Tiku ↔ Lubuk Basung**
+
+## ✨ Fitur Utama
+
+### Pengguna
+
+- Registrasi dan autentikasi akun
+- Pencarian jadwal dan pemesanan tiket
+- Pemilihan kursi secara digital
+- Pembayaran melalui Midtrans
+- E-Tiket dengan QR Code
+- Pengiriman tiket melalui email
+- Informasi cuaca dan lalu lintas otomatis
+
+### Admin
+
+- Dashboard monitoring
+- Pengelolaan pengguna dan armada
+- Pengelolaan jadwal dan tarif
+- Monitoring pemesanan dan pembayaran
+- Pengelolaan laporan keuangan
+- Monitoring informasi perjalanan
+
+## 🛠️ Teknologi
+
+| Teknologi | Kegunaan |
+| :--- | :--- |
+| Flutter & Dart | Pengembangan antarmuka |
+| Firebase Authentication | Autentikasi pengguna |
+| Cloud Firestore | Pengelolaan basis data |
+| Node.js & Express.js | Backend dan REST API |
+| Midtrans | Payment Gateway (Sandbox) |
+| BMKG API | Informasi prakiraan cuaca |
+| TomTom API | Informasi lalu lintas |
+| Nodemailer | Pengiriman email otomatis |
+| GitHub & Trello | Kolaborasi dan manajemen project |
+
+## 👥 Development Team
+
+| Nama | NIM | Role | Supporting Role |
+| :--- | :--- | :--- | :--- |
+| Rindhiani Putri | 23343017 | Backend Developer |
+| Meli Fitri Zamili | 23343010 | Backend Developer | 
+| Intan Sepriyelmi | [NIM] | Frontend Developer | 
+
+## 🎓 Project Information
+
+| Keterangan | Informasi |
+| :--- | :--- |
+| Project | Capstone Project |
+| Kelompok | Kelompok 5 |
+| Dosen Pembimbing | Dr. Yeka Hendriyani, S.Kom., M.Kom. |
+| Institusi | Universitas Negeri Padang |
+| Tahun | 2026 |
+
+---
+
+<div align="center">
+
+**Developed by Team 5 — TranexGo**
+
+Fakultas Teknik · Universitas Negeri Padang
+
+© 2026 TranexGo
+
+</div>
