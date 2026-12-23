@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+serviceAccountKey.json
+service-account.json
+*-firebase-adminsdk-*.json
+*serviceAccount*.json
+
+# Backend Node.js
+node_modules/
+backend/node_modules/
+
+# Logs
+*.log
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Firebase local cache
+.firebase/
+firebase-debug.log
+
+# IDE
+.idea/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
