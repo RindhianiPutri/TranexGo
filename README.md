@@ -68,11 +68,11 @@ sebagai mitra, dengan cakupan rute:
 
 ## 👥 Development Team
 
-| Nama | NIM | Role | Supporting Role |
+| Nama | NIM | Main Role | Supporting Role |
 | :--- | :--- | :--- | :--- |
-| Rindhiani Putri | 23343017 | Backend Developer |
-| Meli Fitri Zamili | 23343010 | Backend Developer | 
-| Intan Sepriyelmi | [NIM] | Frontend Developer | 
+| Rindhiani Putri | 23343017 | Backend Developer | UI/UX Designer & API Integrator |
+| Meli Fitri Zamili | 23343010 | Backend Developer | Usability Tester |
+| Intan Sepriyelmi | [NIM] | Frontend Developer | Data Security & Privacy |
 
 ## 🎓 Project Information
 
