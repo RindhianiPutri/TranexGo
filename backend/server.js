@@ -46,15 +46,21 @@ const env = process.env;
 const SEAT_CAPACITY = 18;
 const SERVICE_FEE = 2000;
 
-if (
-  env.MIDTRANS_IS_PRODUCTION !== 'false' ||
-  !env.MIDTRANS_SERVER_KEY ||
-  !env.MIDTRANS_CLIENT_KEY ||
-  !env.MIDTRANS_SERVER_KEY.trim().startsWith('SB-Mid-server-') ||
-  !env.MIDTRANS_CLIENT_KEY.trim().startsWith('SB-Mid-client-')
-) {
+if (env.MIDTRANS_IS_PRODUCTION?.trim() !== 'false') {
   throw new Error(
-    'Lengkapi Access Keys Midtrans Sandbox: Server Key dan Client Key.'
+    'MIDTRANS_IS_PRODUCTION wajib bernilai false.'
+  );
+}
+
+if (!env.MIDTRANS_SERVER_KEY?.trim()) {
+  throw new Error(
+    'MIDTRANS_SERVER_KEY belum diisi.'
+  );
+}
+
+if (!env.MIDTRANS_CLIENT_KEY?.trim()) {
+  throw new Error(
+    'MIDTRANS_CLIENT_KEY belum diisi.'
   );
 }
 
